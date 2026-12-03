@@ -1,0 +1,530 @@
+[
+  {
+    "id": "design/traditional-fashion",
+    "remote": "/Design/webp/Design-image1.webp",
+    "local": "design/traditional-fashion.webp",
+    "alt": "Traditional fashion design"
+  },
+  {
+    "id": "design/gurorganic-campaign",
+    "remote": "/Design/webp/Design-image2.webp",
+    "local": "design/gurorganic-campaign.webp",
+    "alt": "Gurorganic campaign"
+  },
+  {
+    "id": "design/fashion-photography",
+    "remote": "/Design/webp/Design-image3-1.webp",
+    "local": "design/fashion-photography.webp",
+    "alt": "Fashion photography"
+  },
+  {
+    "id": "design/kalki-fashion",
+    "remote": "/Design/webp/Design-image4-1.webp",
+    "local": "design/kalki-fashion.webp",
+    "alt": "Kalki fashion"
+  },
+  {
+    "id": "design/product-photography",
+    "remote": "/Design/webp/img28.webp",
+    "local": "design/product-photography.webp",
+    "alt": "Product photography"
+  },
+  {
+    "id": "design/visual-vocabulary-1",
+    "remote": "/Design/webp/D_img1.webp",
+    "local": "design/visual-vocabulary-1.webp",
+    "alt": "Visual vocabulary design 1"
+  },
+  {
+    "id": "design/visual-vocabulary-2",
+    "remote": "/Design/webp/D_img2.webp",
+    "local": "design/visual-vocabulary-2.webp",
+    "alt": "Visual vocabulary design 2"
+  },
+  {
+    "id": "design/print-1",
+    "remote": "/Design/webp/print_1.webp",
+    "local": "design/print-1.webp",
+    "alt": "Print design 1"
+  },
+  {
+    "id": "design/print-2",
+    "remote": "/Design/webp/print_2.webp",
+    "local": "design/print-2.webp",
+    "alt": "Print design 2"
+  },
+  {
+    "id": "design/mailer-1",
+    "remote": "/Mailer/webp/1.webp",
+    "local": "design/mailer-1.webp",
+    "alt": "Email mailer design 1"
+  },
+  {
+    "id": "design/mailer-2",
+    "remote": "/Mailer/webp/2.webp",
+    "local": "design/mailer-2.webp",
+    "alt": "Email mailer design 2"
+  },
+  {
+    "id": "design/mailer-3",
+    "remote": "/Mailer/webp/Group.webp",
+    "local": "design/mailer-3.webp",
+    "alt": "Email mailer design 3"
+  },
+  {
+    "id": "design/mailer-4",
+    "remote": "/Mailer/webp/4.webp",
+    "local": "design/mailer-4.webp",
+    "alt": "Email mailer design 4"
+  },
+  {
+    "id": "design/mailer-5",
+    "remote": "/Mailer/webp/5.webp",
+    "local": "design/mailer-5.webp",
+    "alt": "Email mailer design 5"
+  },
+  {
+    "id": "design/mailer-6",
+    "remote": "/Mailer/webp/6.webp",
+    "local": "design/mailer-6.webp",
+    "alt": "Email mailer design 6"
+  },
+  {
+    "id": "design/mailer-7",
+    "remote": "/Mailer/webp/7.webp",
+    "local": "design/mailer-7.webp",
+    "alt": "Email mailer design 7"
+  },
+  {
+    "id": "brands/brand-01",
+    "remote": "/brands/png/1.png",
+    "local": "brands/brand-01.png",
+    "alt": "Client brand logo 1"
+  },
+  {
+    "id": "brands/brand-02",
+    "remote": "/brands/png/2.png",
+    "local": "brands/brand-02.png",
+    "alt": "Client brand logo 2"
+  },
+  {
+    "id": "brands/brand-03",
+    "remote": "/brands/png/3.png",
+    "local": "brands/brand-03.png",
+    "alt": "Client brand logo 3"
+  },
+  {
+    "id": "brands/brand-04",
+    "remote": "/brands/png/4.png",
+    "local": "brands/brand-04.png",
+    "alt": "Client brand logo 4"
+  },
+  {
+    "id": "brands/brand-05",
+    "remote": "/brands/png/5.png",
+    "local": "brands/brand-05.png",
+    "alt": "Client brand logo 5"
+  },
+  {
+    "id": "brands/brand-06",
+    "remote": "/brands/png/6.png",
+    "local": "brands/brand-06.png",
+    "alt": "Client brand logo 6"
+  },
+  {
+    "id": "brands/brand-07",
+    "remote": "/brands/png/7.png",
+    "local": "brands/brand-07.png",
+    "alt": "Client brand logo 7"
+  },
+  {
+    "id": "brands/brand-08",
+    "remote": "/brands/png/8.png",
+    "local": "brands/brand-08.png",
+    "alt": "Client brand logo 8"
+  },
+  {
+    "id": "brands/brand-09",
+    "remote": "/brands/png/9.png",
+    "local": "brands/brand-09.png",
+    "alt": "Client brand logo 9"
+  },
+  {
+    "id": "brands/brand-10",
+    "remote": "/brands/png/10.png",
+    "local": "brands/brand-10.png",
+    "alt": "Client brand logo 10"
+  },
+  {
+    "id": "brands/brand-11",
+    "remote": "/brands/png/11.png",
+    "local": "brands/brand-11.png",
+    "alt": "Client brand logo 11"
+  },
+  {
+    "id": "brands/brand-12",
+    "remote": "/brands/png/12.png",
+    "local": "brands/brand-12.png",
+    "alt": "Client brand logo 12"
+  },
+  {
+    "id": "brands/brand-13",
+    "remote": "/brands/png/13.png",
+    "local": "brands/brand-13.png",
+    "alt": "Client brand logo 13"
+  },
+  {
+    "id": "brands/brand-14",
+    "remote": "/brands/png/14.png",
+    "local": "brands/brand-14.png",
+    "alt": "Client brand logo 14"
+  },
+  {
+    "id": "pr/hero",
+    "remote": "/PR-images/PR_top.webp",
+    "local": "pr/hero.webp",
+    "alt": "Cultural celebration with people in traditional attire"
+  },
+  {
+    "id": "pr/press-screenshot",
+    "remote": "/PR-images/PR-first.webp",
+    "local": "pr/press-screenshot.webp",
+    "alt": "BuzzFeed news article screenshot"
+  },
+  {
+    "id": "pr/press-secondary",
+    "remote": "/PR-images/PR_2.webp",
+    "local": "pr/press-secondary.webp",
+    "alt": "Secondary news image"
+  },
+  {
+    "id": "pr/celebrity-vamika",
+    "remote": "/Vamika-janvi/web/vamika2.jpeg",
+    "local": "pr/celebrity-vamika.jpeg",
+    "alt": "Vamika"
+  },
+  {
+    "id": "pr/celebrity-janvi",
+    "remote": "/Vamika-janvi/web/janvikapoor1.jpeg",
+    "local": "pr/celebrity-janvi.jpeg",
+    "alt": "Janvi Kapoor"
+  },
+  {
+    "id": "pr/media-red",
+    "remote": "/PR-images/webp/PR-section2-img1.webp",
+    "local": "pr/media-red.webp",
+    "alt": "Woman in red holding product"
+  },
+  {
+    "id": "pr/media-patterned",
+    "remote": "/PR-images/webp/PR-section2-img2.webp",
+    "local": "pr/media-patterned.webp",
+    "alt": "Woman in patterned outfit"
+  },
+  {
+    "id": "pr/fashion-01",
+    "remote": "/PR-images/webp/1.webp",
+    "local": "pr/fashion-01.webp",
+    "alt": "Fashion placement 1"
+  },
+  {
+    "id": "pr/fashion-02",
+    "remote": "/PR-images/webp/2.webp",
+    "local": "pr/fashion-02.webp",
+    "alt": "Fashion placement 2"
+  },
+  {
+    "id": "pr/fashion-03",
+    "remote": "/PR-images/webp/16-1.webp",
+    "local": "pr/fashion-03.webp",
+    "alt": "Fashion placement 3"
+  },
+  {
+    "id": "pr/fashion-04",
+    "remote": "/PR-images/webp/3.webp",
+    "local": "pr/fashion-04.webp",
+    "alt": "Fashion placement 4"
+  },
+  {
+    "id": "pr/fashion-05",
+    "remote": "/PR-images/webp/4.webp",
+    "local": "pr/fashion-05.webp",
+    "alt": "Fashion placement 5"
+  },
+  {
+    "id": "pr/fashion-06",
+    "remote": "/PR-images/webp/5.webp",
+    "local": "pr/fashion-06.webp",
+    "alt": "Fashion placement 6"
+  },
+  {
+    "id": "pr/fashion-07",
+    "remote": "/PR-images/webp/6.webp",
+    "local": "pr/fashion-07.webp",
+    "alt": "Fashion placement 7"
+  },
+  {
+    "id": "pr/fashion-08",
+    "remote": "/PR-images/webp/7.webp",
+    "local": "pr/fashion-08.webp",
+    "alt": "Fashion placement 8"
+  },
+  {
+    "id": "pr/fashion-09",
+    "remote": "/PR-images/webp/8.webp",
+    "local": "pr/fashion-09.webp",
+    "alt": "Fashion placement 9"
+  },
+  {
+    "id": "pr/fashion-10",
+    "remote": "/PR-images/webp/9.webp",
+    "local": "pr/fashion-10.webp",
+    "alt": "Fashion placement 10"
+  },
+  {
+    "id": "pr/fashion-11",
+    "remote": "/PR-images/webp/10.webp",
+    "local": "pr/fashion-11.webp",
+    "alt": "Fashion placement 11"
+  },
+  {
+    "id": "pr/fashion-12",
+    "remote": "/PR-images/webp/11.webp",
+    "local": "pr/fashion-12.webp",
+    "alt": "Fashion placement 12"
+  },
+  {
+    "id": "pr/fashion-13",
+    "remote": "/PR-images/webp/12.webp",
+    "local": "pr/fashion-13.webp",
+    "alt": "Fashion placement 13"
+  },
+  {
+    "id": "pr/fashion-14",
+    "remote": "/PR-images/webp/13.webp",
+    "local": "pr/fashion-14.webp",
+    "alt": "Fashion placement 14"
+  },
+  {
+    "id": "pr/fashion-15",
+    "remote": "/PR-images/webp/14.webp",
+    "local": "pr/fashion-15.webp",
+    "alt": "Fashion placement 15"
+  },
+  {
+    "id": "pr/fashion-16",
+    "remote": "/PR-images/webp/15.webp",
+    "local": "pr/fashion-16.webp",
+    "alt": "Fashion placement 16"
+  },
+  {
+    "id": "pr/fashion-17",
+    "remote": "/PR-images/webp/17.webp",
+    "local": "pr/fashion-17.webp",
+    "alt": "Fashion placement 17"
+  },
+  {
+    "id": "pr/fashion-18",
+    "remote": "/PR-images/webp/18.webp",
+    "local": "pr/fashion-18.webp",
+    "alt": "Fashion placement 18"
+  },
+  {
+    "id": "pr/fashion-19",
+    "remote": "/PR-images/webp/19.webp",
+    "local": "pr/fashion-19.webp",
+    "alt": "Fashion placement 19"
+  },
+  {
+    "id": "pr/fashion-20",
+    "remote": "/PR-images/webp/20.webp",
+    "local": "pr/fashion-20.webp",
+    "alt": "Fashion placement 20"
+  },
+  {
+    "id": "pr/press-01",
+    "remote": "/third/webp/PR4_1.webp",
+    "local": "pr/press-01.webp",
+    "alt": "Press portfolio item 1"
+  },
+  {
+    "id": "pr/press-02",
+    "remote": "/third/webp/PR3_1.webp",
+    "local": "pr/press-02.webp",
+    "alt": "Press portfolio item 2"
+  },
+  {
+    "id": "pr/press-03",
+    "remote": "/third/webp/PR2_1.webp",
+    "local": "pr/press-03.webp",
+    "alt": "Press portfolio item 3"
+  },
+  {
+    "id": "pr/press-04",
+    "remote": "/third/webp/PR1_1.webp",
+    "local": "pr/press-04.webp",
+    "alt": "Press portfolio item 4"
+  },
+  {
+    "id": "pr/press-05",
+    "remote": "/third/webp/PR5_1.webp",
+    "local": "pr/press-05.webp",
+    "alt": "Press portfolio item 5"
+  },
+  {
+    "id": "pr/press-06",
+    "remote": "/third/webp/PR6_1.webp",
+    "local": "pr/press-06.webp",
+    "alt": "Press portfolio item 6"
+  },
+  {
+    "id": "pr/press-07",
+    "remote": "/third/webp/PR7_1.webp",
+    "local": "pr/press-07.webp",
+    "alt": "Press portfolio item 7"
+  },
+  {
+    "id": "pr/press-08",
+    "remote": "/third/webp/PR8_1.webp",
+    "local": "pr/press-08.webp",
+    "alt": "Press portfolio item 8"
+  },
+  {
+    "id": "pr/press-09",
+    "remote": "/third/webp/PR9_1.webp",
+    "local": "pr/press-09.webp",
+    "alt": "Press portfolio item 9"
+  },
+  {
+    "id": "pr/press-10",
+    "remote": "/third/webp/PR11_1.webp",
+    "local": "pr/press-10.webp",
+    "alt": "Press portfolio item 10"
+  },
+  {
+    "id": "pr/press-11",
+    "remote": "/third/webp/PR12_1.webp",
+    "local": "pr/press-11.webp",
+    "alt": "Press portfolio item 11"
+  },
+  {
+    "id": "pr/influencer-01",
+    "remote": "/Influencers/webp/img1.webp",
+    "local": "pr/influencer-01.webp",
+    "alt": "Influencer collaboration 1"
+  },
+  {
+    "id": "pr/influencer-02",
+    "remote": "/Influencers/webp/img2.webp",
+    "local": "pr/influencer-02.webp",
+    "alt": "Influencer collaboration 2"
+  },
+  {
+    "id": "pr/influencer-03",
+    "remote": "/Influencers/webp/img3.webp",
+    "local": "pr/influencer-03.webp",
+    "alt": "Influencer collaboration 3"
+  },
+  {
+    "id": "pr/influencer-04",
+    "remote": "/Influencers/webp/imgn11.webp",
+    "local": "pr/influencer-04.webp",
+    "alt": "Influencer collaboration 4"
+  },
+  {
+    "id": "pr/influencer-05",
+    "remote": "/Influencers/webp/img4.webp",
+    "local": "pr/influencer-05.webp",
+    "alt": "Influencer collaboration 5"
+  },
+  {
+    "id": "pr/influencer-06",
+    "remote": "/Influencers/webp/img5.webp",
+    "local": "pr/influencer-06.webp",
+    "alt": "Influencer collaboration 6"
+  },
+  {
+    "id": "pr/influencer-07",
+    "remote": "/Influencers/webp/img6.webp",
+    "local": "pr/influencer-07.webp",
+    "alt": "Influencer collaboration 7"
+  },
+  {
+    "id": "pr/influencer-08",
+    "remote": "/Influencers/webp/img7.webp",
+    "local": "pr/influencer-08.webp",
+    "alt": "Influencer collaboration 8"
+  },
+  {
+    "id": "pr/influencer-09",
+    "remote": "/Influencers/webp/img8.webp",
+    "local": "pr/influencer-09.webp",
+    "alt": "Influencer collaboration 9"
+  },
+  {
+    "id": "pr/influencer-10",
+    "remote": "/Influencers/webp/img9.webp",
+    "local": "pr/influencer-10.webp",
+    "alt": "Influencer collaboration 10"
+  },
+  {
+    "id": "pr/influencer-11",
+    "remote": "/Influencers/webp/imgn10.webp",
+    "local": "pr/influencer-11.webp",
+    "alt": "Influencer collaboration 11"
+  },
+  {
+    "id": "pr/stylist-01",
+    "remote": "/stylist/webp/img1.webp",
+    "local": "pr/stylist-01.webp",
+    "alt": "Stylist collaboration 1"
+  },
+  {
+    "id": "pr/stylist-02",
+    "remote": "/stylist/webp/img2.webp",
+    "local": "pr/stylist-02.webp",
+    "alt": "Stylist collaboration 2"
+  },
+  {
+    "id": "pr/stylist-03",
+    "remote": "/stylist/webp/img3.webp",
+    "local": "pr/stylist-03.webp",
+    "alt": "Stylist collaboration 3"
+  },
+  {
+    "id": "pr/stylist-04",
+    "remote": "/stylist/webp/img4.webp",
+    "local": "pr/stylist-04.webp",
+    "alt": "Stylist collaboration 4"
+  },
+  {
+    "id": "pr/stylist-05",
+    "remote": "/stylist/webp/img5.webp",
+    "local": "pr/stylist-05.webp",
+    "alt": "Stylist collaboration 5"
+  },
+  {
+    "id": "pr/stylist-06",
+    "remote": "/stylist/webp/img6.webp",
+    "local": "pr/stylist-06.webp",
+    "alt": "Stylist collaboration 6"
+  },
+  {
+    "id": "logo/anchor",
+    "remote": "/Vector 4.png",
+    "local": "logo/anchor.png",
+    "alt": "Anchor icon (Cultre Boat logo, part 1)"
+  },
+  {
+    "id": "logo/bubbles",
+    "remote": "/Group 2.png",
+    "local": "logo/bubbles.png",
+    "alt": "Bubbles icon (Cultre Boat logo, part 2)"
+  },
+  {
+    "id": "logo/lighthouse",
+    "remote": "/Vector 3.png",
+    "local": "logo/lighthouse.png",
+    "alt": "Lighthouse icon (Cultre Boat logo, part 3)"
+  }
+]

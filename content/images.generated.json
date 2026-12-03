@@ -1,0 +1,530 @@
+{
+  "design/traditional-fashion": {
+    "src": "/images/design/traditional-fashion.webp",
+    "width": 892,
+    "height": 578,
+    "bytes": 84866
+  },
+  "design/gurorganic-campaign": {
+    "src": "/images/design/gurorganic-campaign.webp",
+    "width": 892,
+    "height": 578,
+    "bytes": 60116
+  },
+  "design/fashion-photography": {
+    "src": "/images/design/fashion-photography.webp",
+    "width": 737,
+    "height": 554,
+    "bytes": 29402
+  },
+  "design/kalki-fashion": {
+    "src": "/images/design/kalki-fashion.webp",
+    "width": 1040,
+    "height": 674,
+    "bytes": 43300
+  },
+  "design/product-photography": {
+    "src": "/images/design/product-photography.webp",
+    "width": 800,
+    "height": 1200,
+    "bytes": 226400
+  },
+  "design/visual-vocabulary-1": {
+    "src": "/images/design/visual-vocabulary-1.webp",
+    "width": 600,
+    "height": 899,
+    "bytes": 37952
+  },
+  "design/visual-vocabulary-2": {
+    "src": "/images/design/visual-vocabulary-2.webp",
+    "width": 600,
+    "height": 899,
+    "bytes": 59090
+  },
+  "design/print-1": {
+    "src": "/images/design/print-1.webp",
+    "width": 500,
+    "height": 700,
+    "bytes": 52452
+  },
+  "design/print-2": {
+    "src": "/images/design/print-2.webp",
+    "width": 500,
+    "height": 700,
+    "bytes": 16198
+  },
+  "design/mailer-1": {
+    "src": "/images/design/mailer-1.webp",
+    "width": 1625,
+    "height": 3083,
+    "bytes": 378234
+  },
+  "design/mailer-2": {
+    "src": "/images/design/mailer-2.webp",
+    "width": 1223,
+    "height": 1363,
+    "bytes": 78930
+  },
+  "design/mailer-3": {
+    "src": "/images/design/mailer-3.webp",
+    "width": 853,
+    "height": 1930,
+    "bytes": 155870
+  },
+  "design/mailer-4": {
+    "src": "/images/design/mailer-4.webp",
+    "width": 1180,
+    "height": 2650,
+    "bytes": 289202
+  },
+  "design/mailer-5": {
+    "src": "/images/design/mailer-5.webp",
+    "width": 1080,
+    "height": 3776,
+    "bytes": 179154
+  },
+  "design/mailer-6": {
+    "src": "/images/design/mailer-6.webp",
+    "width": 600,
+    "height": 2616,
+    "bytes": 173094
+  },
+  "design/mailer-7": {
+    "src": "/images/design/mailer-7.webp",
+    "width": 1621,
+    "height": 2587,
+    "bytes": 243970
+  },
+  "brands/brand-01": {
+    "src": "/images/brands/brand-01.png",
+    "width": 2200,
+    "height": 2240,
+    "bytes": 873152
+  },
+  "brands/brand-02": {
+    "src": "/images/brands/brand-02.png",
+    "width": 2200,
+    "height": 2240,
+    "bytes": 284155
+  },
+  "brands/brand-03": {
+    "src": "/images/brands/brand-03.png",
+    "width": 2200,
+    "height": 2240,
+    "bytes": 87715
+  },
+  "brands/brand-04": {
+    "src": "/images/brands/brand-04.png",
+    "width": 2200,
+    "height": 2240,
+    "bytes": 156586
+  },
+  "brands/brand-05": {
+    "src": "/images/brands/brand-05.png",
+    "width": 2200,
+    "height": 2240,
+    "bytes": 223833
+  },
+  "brands/brand-06": {
+    "src": "/images/brands/brand-06.png",
+    "width": 2200,
+    "height": 2240,
+    "bytes": 127149
+  },
+  "brands/brand-07": {
+    "src": "/images/brands/brand-07.png",
+    "width": 1100,
+    "height": 1120,
+    "bytes": 161505
+  },
+  "brands/brand-08": {
+    "src": "/images/brands/brand-08.png",
+    "width": 2200,
+    "height": 2240,
+    "bytes": 95695
+  },
+  "brands/brand-09": {
+    "src": "/images/brands/brand-09.png",
+    "width": 2200,
+    "height": 2240,
+    "bytes": 80176
+  },
+  "brands/brand-10": {
+    "src": "/images/brands/brand-10.png",
+    "width": 2200,
+    "height": 2240,
+    "bytes": 107140
+  },
+  "brands/brand-11": {
+    "src": "/images/brands/brand-11.png",
+    "width": 2200,
+    "height": 2240,
+    "bytes": 62239
+  },
+  "brands/brand-12": {
+    "src": "/images/brands/brand-12.png",
+    "width": 2200,
+    "height": 2240,
+    "bytes": 161406
+  },
+  "brands/brand-13": {
+    "src": "/images/brands/brand-13.png",
+    "width": 2200,
+    "height": 2240,
+    "bytes": 146401
+  },
+  "brands/brand-14": {
+    "src": "/images/brands/brand-14.png",
+    "width": 2200,
+    "height": 2240,
+    "bytes": 308284
+  },
+  "pr/hero": {
+    "src": "/images/pr/hero.webp",
+    "width": 500,
+    "height": 327,
+    "bytes": 53276
+  },
+  "pr/press-screenshot": {
+    "src": "/images/pr/press-screenshot.webp",
+    "width": 790,
+    "height": 875,
+    "bytes": 72196
+  },
+  "pr/press-secondary": {
+    "src": "/images/pr/press-secondary.webp",
+    "width": 500,
+    "height": 327,
+    "bytes": 37172
+  },
+  "pr/celebrity-vamika": {
+    "src": "/images/pr/celebrity-vamika.jpeg",
+    "width": 1400,
+    "height": 1750,
+    "bytes": 412808
+  },
+  "pr/celebrity-janvi": {
+    "src": "/images/pr/celebrity-janvi.jpeg",
+    "width": 1127,
+    "height": 1408,
+    "bytes": 1722614
+  },
+  "pr/media-red": {
+    "src": "/images/pr/media-red.webp",
+    "width": 473,
+    "height": 652,
+    "bytes": 19290
+  },
+  "pr/media-patterned": {
+    "src": "/images/pr/media-patterned.webp",
+    "width": 645,
+    "height": 652,
+    "bytes": 41372
+  },
+  "pr/fashion-01": {
+    "src": "/images/pr/fashion-01.webp",
+    "width": 555,
+    "height": 694,
+    "bytes": 53068
+  },
+  "pr/fashion-02": {
+    "src": "/images/pr/fashion-02.webp",
+    "width": 555,
+    "height": 694,
+    "bytes": 36798
+  },
+  "pr/fashion-03": {
+    "src": "/images/pr/fashion-03.webp",
+    "width": 555,
+    "height": 694,
+    "bytes": 40320
+  },
+  "pr/fashion-04": {
+    "src": "/images/pr/fashion-04.webp",
+    "width": 555,
+    "height": 694,
+    "bytes": 48974
+  },
+  "pr/fashion-05": {
+    "src": "/images/pr/fashion-05.webp",
+    "width": 555,
+    "height": 694,
+    "bytes": 25542
+  },
+  "pr/fashion-06": {
+    "src": "/images/pr/fashion-06.webp",
+    "width": 555,
+    "height": 694,
+    "bytes": 27312
+  },
+  "pr/fashion-07": {
+    "src": "/images/pr/fashion-07.webp",
+    "width": 555,
+    "height": 694,
+    "bytes": 41384
+  },
+  "pr/fashion-08": {
+    "src": "/images/pr/fashion-08.webp",
+    "width": 555,
+    "height": 694,
+    "bytes": 43654
+  },
+  "pr/fashion-09": {
+    "src": "/images/pr/fashion-09.webp",
+    "width": 555,
+    "height": 694,
+    "bytes": 28862
+  },
+  "pr/fashion-10": {
+    "src": "/images/pr/fashion-10.webp",
+    "width": 555,
+    "height": 694,
+    "bytes": 44498
+  },
+  "pr/fashion-11": {
+    "src": "/images/pr/fashion-11.webp",
+    "width": 555,
+    "height": 694,
+    "bytes": 123058
+  },
+  "pr/fashion-12": {
+    "src": "/images/pr/fashion-12.webp",
+    "width": 555,
+    "height": 694,
+    "bytes": 40156
+  },
+  "pr/fashion-13": {
+    "src": "/images/pr/fashion-13.webp",
+    "width": 555,
+    "height": 694,
+    "bytes": 24322
+  },
+  "pr/fashion-14": {
+    "src": "/images/pr/fashion-14.webp",
+    "width": 555,
+    "height": 694,
+    "bytes": 30650
+  },
+  "pr/fashion-15": {
+    "src": "/images/pr/fashion-15.webp",
+    "width": 555,
+    "height": 694,
+    "bytes": 27278
+  },
+  "pr/fashion-16": {
+    "src": "/images/pr/fashion-16.webp",
+    "width": 555,
+    "height": 694,
+    "bytes": 93364
+  },
+  "pr/fashion-17": {
+    "src": "/images/pr/fashion-17.webp",
+    "width": 555,
+    "height": 694,
+    "bytes": 67732
+  },
+  "pr/fashion-18": {
+    "src": "/images/pr/fashion-18.webp",
+    "width": 555,
+    "height": 694,
+    "bytes": 28870
+  },
+  "pr/fashion-19": {
+    "src": "/images/pr/fashion-19.webp",
+    "width": 555,
+    "height": 694,
+    "bytes": 84444
+  },
+  "pr/fashion-20": {
+    "src": "/images/pr/fashion-20.webp",
+    "width": 555,
+    "height": 694,
+    "bytes": 17916
+  },
+  "pr/press-01": {
+    "src": "/images/pr/press-01.webp",
+    "width": 708,
+    "height": 613,
+    "bytes": 50130
+  },
+  "pr/press-02": {
+    "src": "/images/pr/press-02.webp",
+    "width": 703,
+    "height": 613,
+    "bytes": 39476
+  },
+  "pr/press-03": {
+    "src": "/images/pr/press-03.webp",
+    "width": 603,
+    "height": 613,
+    "bytes": 54418
+  },
+  "pr/press-04": {
+    "src": "/images/pr/press-04.webp",
+    "width": 903,
+    "height": 613,
+    "bytes": 67118
+  },
+  "pr/press-05": {
+    "src": "/images/pr/press-05.webp",
+    "width": 490,
+    "height": 613,
+    "bytes": 50124
+  },
+  "pr/press-06": {
+    "src": "/images/pr/press-06.webp",
+    "width": 456,
+    "height": 613,
+    "bytes": 55362
+  },
+  "pr/press-07": {
+    "src": "/images/pr/press-07.webp",
+    "width": 489,
+    "height": 613,
+    "bytes": 51284
+  },
+  "pr/press-08": {
+    "src": "/images/pr/press-08.webp",
+    "width": 456,
+    "height": 613,
+    "bytes": 42786
+  },
+  "pr/press-09": {
+    "src": "/images/pr/press-09.webp",
+    "width": 490,
+    "height": 613,
+    "bytes": 59966
+  },
+  "pr/press-10": {
+    "src": "/images/pr/press-10.webp",
+    "width": 468,
+    "height": 613,
+    "bytes": 67772
+  },
+  "pr/press-11": {
+    "src": "/images/pr/press-11.webp",
+    "width": 933,
+    "height": 613,
+    "bytes": 119380
+  },
+  "pr/influencer-01": {
+    "src": "/images/pr/influencer-01.webp",
+    "width": 603,
+    "height": 754,
+    "bytes": 44198
+  },
+  "pr/influencer-02": {
+    "src": "/images/pr/influencer-02.webp",
+    "width": 603,
+    "height": 754,
+    "bytes": 24148
+  },
+  "pr/influencer-03": {
+    "src": "/images/pr/influencer-03.webp",
+    "width": 603,
+    "height": 754,
+    "bytes": 28678
+  },
+  "pr/influencer-04": {
+    "src": "/images/pr/influencer-04.webp",
+    "width": 603,
+    "height": 754,
+    "bytes": 74710
+  },
+  "pr/influencer-05": {
+    "src": "/images/pr/influencer-05.webp",
+    "width": 603,
+    "height": 754,
+    "bytes": 34586
+  },
+  "pr/influencer-06": {
+    "src": "/images/pr/influencer-06.webp",
+    "width": 603,
+    "height": 754,
+    "bytes": 35638
+  },
+  "pr/influencer-07": {
+    "src": "/images/pr/influencer-07.webp",
+    "width": 603,
+    "height": 754,
+    "bytes": 37726
+  },
+  "pr/influencer-08": {
+    "src": "/images/pr/influencer-08.webp",
+    "width": 603,
+    "height": 754,
+    "bytes": 110894
+  },
+  "pr/influencer-09": {
+    "src": "/images/pr/influencer-09.webp",
+    "width": 603,
+    "height": 754,
+    "bytes": 57086
+  },
+  "pr/influencer-10": {
+    "src": "/images/pr/influencer-10.webp",
+    "width": 603,
+    "height": 754,
+    "bytes": 69346
+  },
+  "pr/influencer-11": {
+    "src": "/images/pr/influencer-11.webp",
+    "width": 604,
+    "height": 754,
+    "bytes": 32302
+  },
+  "pr/stylist-01": {
+    "src": "/images/pr/stylist-01.webp",
+    "width": 603,
+    "height": 754,
+    "bytes": 56250
+  },
+  "pr/stylist-02": {
+    "src": "/images/pr/stylist-02.webp",
+    "width": 603,
+    "height": 754,
+    "bytes": 42392
+  },
+  "pr/stylist-03": {
+    "src": "/images/pr/stylist-03.webp",
+    "width": 603,
+    "height": 754,
+    "bytes": 43814
+  },
+  "pr/stylist-04": {
+    "src": "/images/pr/stylist-04.webp",
+    "width": 603,
+    "height": 754,
+    "bytes": 36316
+  },
+  "pr/stylist-05": {
+    "src": "/images/pr/stylist-05.webp",
+    "width": 603,
+    "height": 754,
+    "bytes": 48258
+  },
+  "pr/stylist-06": {
+    "src": "/images/pr/stylist-06.webp",
+    "width": 603,
+    "height": 754,
+    "bytes": 43994
+  },
+  "logo/anchor": {
+    "src": "/images/logo/anchor.png",
+    "width": 60,
+    "height": 65,
+    "bytes": 1064
+  },
+  "logo/bubbles": {
+    "src": "/images/logo/bubbles.png",
+    "width": 63,
+    "height": 73,
+    "bytes": 1221
+  },
+  "logo/lighthouse": {
+    "src": "/images/logo/lighthouse.png",
+    "width": 64,
+    "height": 73,
+    "bytes": 1588
+  }
+}

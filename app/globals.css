@@ -1,49 +1,129 @@
+/* ===== Design tokens =====
+   CONFIRMED = measured on cultreboat.com in DevTools.
+   PROPOSED  = our own decision, not taken from the original. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* CONFIRMED */
+  --color-navy: #2a4862;
+  --color-text: #f0f0f0;
+
+  /* PROPOSED */
+  --color-navy-deep: #1f3649;
+  --color-line: rgb(240 240 240 / 0.25);
+
+  /* Fonts. Bellota Light is inferred from the class name font-bellota-light;
+     Bebas Neue is confirmed on the mobile menu overlay only. */
+  --font-body: var(--font-bellota), system-ui, sans-serif;
+  --font-menu: var(--font-bebas), 'Arial Narrow', sans-serif;
+
+  /* PROPOSED spacing scale (8px base) */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-6: 3rem;
+  --space-8: 4rem;
+  --space-12: 6rem;
+
+  /* Page gutter: 24px on mobile is CONFIRMED (px-6 on the original nav). */
+  --gutter: 1.5rem;
+  --container-max: 80rem; /* PROPOSED */
 }
 
-@media (prefers-color-scheme: dark) {
+/* 48px is CONFIRMED (md:px-12). The 768px breakpoint is ASSUMED (Tailwind default). */
+@media (min-width: 768px) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --gutter: 3rem;
   }
 }
 
-html {
-  height: 100%;
-}
-
-html,
-body {
-  max-width: 100vw;
-  overflow-x: hidden;
-}
-
-body {
-  min-height: 100%;
-  display: flex;
-  flex-direction: column;
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-* {
+/* ===== Reset ===== */
+*,
+*::before,
+*::after {
   box-sizing: border-box;
-  padding: 0;
+}
+
+body {
   margin: 0;
+  background: var(--color-navy);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-weight: 300; /* "light" */
+  line-height: 1.625; /* Tailwind's leading-relaxed (the original uses that class) */
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
 
 a {
   color: inherit;
-  text-decoration: none;
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
+/* ===== Accessibility ===== */
+:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--space-2);
+  top: -100px;
+  z-index: 100;
+  padding: var(--space-1) var(--space-2);
+  background: var(--color-text);
+  color: var(--color-navy);
+}
+
+.skip-link:focus {
+  top: var(--space-2);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
+}
+
+/* ===== Shared layout + temporary page styles (PROPOSED values) ===== */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.875rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.temp-title {
+  margin: 0;
+  font-size: 4rem;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
 }
