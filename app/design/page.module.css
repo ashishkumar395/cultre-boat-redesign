@@ -1,9 +1,10 @@
 .hero {
   padding-block: var(--space-6) var(--space-4);
+  text-align: center;
 }
 
 .title {
-  margin: var(--space-2) 0;
+  margin: var(--space-2) 0 var(--space-4);
   font-size: clamp(3rem, 12vw, 7rem);
   font-weight: 300;
   line-height: 1;
@@ -11,15 +12,10 @@
   text-transform: uppercase;
 }
 
-.subtitle {
-  margin: 0 0 var(--space-4);
-  font-size: 1.25rem;
-}
-
 .jumps,
-.identityGrid,
-.visualGrid,
-.printGrid,
+.two,
+.three,
+.layouts,
 .mailerRow,
 .brandGrid {
   margin: 0;
@@ -30,11 +26,11 @@
 .jumps {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: var(--space-1);
 }
 
-.jump,
-.button {
+.jump {
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
@@ -46,8 +42,7 @@
 
 /* Hover only with a mouse, so buttons don't stay highlighted after a tap */
 @media (hover: hover) {
-  .jump:hover,
-  .button:hover {
+  .jump:hover {
     background: var(--color-text);
     color: var(--color-navy);
   }
@@ -58,57 +53,41 @@
   padding-block: var(--space-6);
   border-top: 1px solid var(--color-line);
   scroll-margin-top: 6rem;
+  text-align: center;
 }
 
 .heading {
-  margin: 0 0 var(--space-4);
-  font-size: clamp(1.75rem, 5vw, 2.75rem);
+  margin: 0 0 var(--space-1);
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
   font-weight: 300;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 
-.identityGrid,
-.visualGrid {
+.sub {
+  margin: 0 0 var(--space-4);
+}
+
+.more {
+  margin: var(--space-4) 0 0;
+}
+
+.two,
+.three,
+.layouts {
   display: grid;
   gap: var(--space-3);
 }
 
-.figure {
-  margin: 0;
+.two li,
+.three li {
+  min-width: 0;
 }
 
-.caption {
-  margin-top: var(--space-1);
-}
-
-.full,
-.landscape,
-.portrait,
+.photo,
 .mailer {
   width: 100%;
   height: auto;
-}
-
-.landscape {
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
-}
-
-.portrait {
-  aspect-ratio: 2 / 3;
-  object-fit: cover;
-}
-
-.printGrid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-2);
-  max-width: 58rem;
-}
-
-.hint {
-  margin: 0 0 var(--space-2);
 }
 
 .mailerRow {
@@ -125,7 +104,8 @@
   position: relative; /* contains the hidden "new tab" text, so it can't widen the page */
 }
 
-.mailerItem a {
+.mailerItem a,
+.layouts a {
   display: block;
 }
 
@@ -146,23 +126,14 @@
   gap: var(--space-2);
 }
 
-.cta {
-  padding-block: var(--space-8);
-  border-top: 1px solid var(--color-line);
-  text-align: center;
-}
-
-.ctaText {
-  margin: 0 0 var(--space-3);
-  font-size: 1.5rem;
-}
-
 @media (min-width: 640px) {
-  .identityGrid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .two,
+  .three {
+    display: flex;
+    align-items: flex-start;
   }
 
-  .visualGrid {
+  .layouts {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
