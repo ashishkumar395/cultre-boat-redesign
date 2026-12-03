@@ -1,0 +1,86 @@
+/* Sticky bar: logo left, menu button right. Padding matches the original nav
+   (24px mobile, 48px from the md breakpoint) via the --gutter token. */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--color-navy);
+}
+
+.bar {
+  position: relative;
+  z-index: 2; /* stays above the full-screen menu so the button can close it */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) var(--gutter);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.logoIcon {
+  height: 2rem; /* PROPOSED: measure the original icon size later */
+  width: auto;
+}
+
+.toggle {
+  display: grid;
+  place-items: center;
+  width: 2.75rem; /* 44px minimum touch target */
+  height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+/* Full-screen menu. Fade length (0.4s) is PROPOSED; the original uses 1s. */
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-navy);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.4s ease, visibility 0s linear 0.4s;
+}
+
+.open {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.4s ease, visibility 0s;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Bebas Neue on the overlay is CONFIRMED; the size is PROPOSED. */
+.link {
+  font-family: var(--font-menu);
+  font-size: clamp(2.5rem, 9vw, 5rem);
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.link:hover,
+.link[aria-current='page'] {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}

@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import { Bellota, Bebas_Neue } from 'next/font/google';
+import Header from '@/components/layout/Header';
 import './globals.css';
 
 // next/font downloads the fonts at build time and serves them from our own domain,
@@ -38,6 +39,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <a className="skip-link" href="#main">
           Skip to content
         </a>
+        <Header />
         <main id="main">{children}</main>
       </body>
     </html>

@@ -1,0 +1,178 @@
+.hero {
+  padding-block: var(--space-6) var(--space-4);
+}
+
+.title {
+  margin: var(--space-2) 0;
+  font-size: clamp(3rem, 12vw, 7rem);
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  margin: 0 0 var(--space-4);
+  font-size: 1.25rem;
+}
+
+.jumps,
+.identityGrid,
+.visualGrid,
+.printGrid,
+.mailerRow,
+.brandGrid {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.jump,
+.button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0 var(--space-2);
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+/* Hover only with a mouse, so buttons don't stay highlighted after a tap */
+@media (hover: hover) {
+  .jump:hover,
+  .button:hover {
+    background: var(--color-text);
+    color: var(--color-navy);
+  }
+}
+
+/* scroll-margin keeps headings clear of the sticky header after a jump */
+.section {
+  padding-block: var(--space-6);
+  border-top: 1px solid var(--color-line);
+  scroll-margin-top: 6rem;
+}
+
+.heading {
+  margin: 0 0 var(--space-4);
+  font-size: clamp(1.75rem, 5vw, 2.75rem);
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.identityGrid,
+.visualGrid {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.figure {
+  margin: 0;
+}
+
+.caption {
+  margin-top: var(--space-1);
+}
+
+.full,
+.landscape,
+.portrait,
+.mailer {
+  width: 100%;
+  height: auto;
+}
+
+.landscape {
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.portrait {
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+.printGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+  max-width: 58rem;
+}
+
+.hint {
+  margin: 0 0 var(--space-2);
+}
+
+.mailerRow {
+  display: flex;
+  gap: var(--space-3);
+  overflow-x: auto;
+  padding-bottom: var(--space-2);
+  scroll-snap-type: x mandatory;
+}
+
+.mailerItem {
+  flex: 0 0 min(70%, 18rem);
+  scroll-snap-align: start;
+  position: relative; /* contains the hidden "new tab" text, so it can't widen the page */
+}
+
+.mailerItem a {
+  display: block;
+}
+
+/* Keeps the focus outline inside the scrolling row so it isn't clipped */
+.mailerItem a:focus-visible {
+  outline-offset: -2px;
+}
+
+.mailer {
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+  object-position: top;
+}
+
+.brandGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.cta {
+  padding-block: var(--space-8);
+  border-top: 1px solid var(--color-line);
+  text-align: center;
+}
+
+.ctaText {
+  margin: 0 0 var(--space-3);
+  font-size: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .identityGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .visualGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .brandGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .brandGrid {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+  }
+}
