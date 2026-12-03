@@ -22,7 +22,8 @@
 .pair,
 .portfolio,
 .pressRow,
-.people {
+.people,
+.matched {
   margin: 0;
   padding: 0;
   list-style: none;
@@ -99,6 +100,20 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+/* Each image's width follows its shape, so a row lines up without cropping */
+.matched {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  max-width: 58rem;
+  margin-inline: auto;
+}
+
+.heroImages li,
+.matched li {
+  min-width: 0;
+}
+
 .figure {
   margin: 0;
 }
@@ -134,7 +149,8 @@
 
 @media (min-width: 640px) {
   .heroImages {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    display: flex;
+    align-items: flex-start;
   }
 
   .portfolio {

@@ -23,7 +23,8 @@ function Gallery({ images, className, sizes }: { images: SiteImage[]; className:
   return (
     <ul className={className}>
       {images.map((image) => (
-        <li key={image.id}>
+        // flex only applies in rows laid out with flexbox (.matched); grids ignore it
+        <li key={image.id} style={{ flex: `${image.width / image.height} 1 0` }}>
           <Image
             src={image.src}
             width={image.width}
@@ -62,7 +63,7 @@ export default function PrPage() {
         {['pr/hero', 'pr/press-screenshot', 'pr/press-secondary'].map((id) => {
           const image = getImage(id);
           return (
-            <li key={id}>
+            <li key={id} style={{ flex: `${image.width / image.height} 1 0` }}>
               <Image
                 src={image.src}
                 width={image.width}
@@ -103,8 +104,8 @@ export default function PrPage() {
         <p className={styles.sub}>Coverage &amp; Placements</p>
         <Gallery
           images={['pr/media-red', 'pr/media-patterned'].map(getImage)}
-          className={styles.pair}
-          sizes="(min-width: 640px) 28rem, 50vw"
+          className={styles.matched}
+          sizes="(min-width: 640px) 32rem, 50vw"
         />
       </section>
 
