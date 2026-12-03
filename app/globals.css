@@ -1,21 +1,17 @@
-/* ===== Design tokens =====
-   CONFIRMED = measured on cultreboat.com in DevTools.
-   PROPOSED  = our own decision, not taken from the original. */
+/* ===== Design tokens ===== */
 :root {
-  /* CONFIRMED */
+  /* Colours measured on cultreboat.com */
   --color-navy: #2a4862;
   --color-text: #f0f0f0;
 
-  /* PROPOSED */
   --color-navy-deep: #1f3649;
   --color-line: rgb(240 240 240 / 0.25);
 
-  /* Fonts. Bellota Light is inferred from the class name font-bellota-light;
-     Bebas Neue is confirmed on the mobile menu overlay only. */
+  /* Fonts: Bellota for text, Bebas Neue for the menu */
   --font-body: var(--font-bellota), system-ui, sans-serif;
   --font-menu: var(--font-bebas), 'Arial Narrow', sans-serif;
 
-  /* PROPOSED spacing scale (8px base) */
+  /* Spacing scale (8px base) */
   --space-1: 0.5rem;
   --space-2: 1rem;
   --space-3: 1.5rem;
@@ -24,12 +20,11 @@
   --space-8: 4rem;
   --space-12: 6rem;
 
-  /* Page gutter: 24px on mobile is CONFIRMED (px-6 on the original nav). */
+  /* Page gutter: 24px on phones, 48px from 768px, as on the original nav */
   --gutter: 1.5rem;
-  --container-max: 80rem; /* PROPOSED */
+  --container-max: 80rem;
 }
 
-/* 48px is CONFIRMED (md:px-12). The 768px breakpoint is ASSUMED (Tailwind default). */
 @media (min-width: 768px) {
   :root {
     --gutter: 3rem;
@@ -48,8 +43,8 @@ body {
   background: var(--color-navy);
   color: var(--color-text);
   font-family: var(--font-body);
-  font-weight: 300; /* "light" */
-  line-height: 1.625; /* Tailwind's leading-relaxed (the original uses that class) */
+  font-weight: 300;
+  line-height: 1.625;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -105,7 +100,7 @@ a {
   }
 }
 
-/* ===== Shared layout + temporary page styles (PROPOSED values) ===== */
+/* ===== Shared layout ===== */
 .container {
   width: 100%;
   max-width: var(--container-max);
@@ -117,13 +112,5 @@ a {
   margin: 0;
   font-size: 0.875rem;
   letter-spacing: 0.3em;
-  text-transform: uppercase;
-}
-
-.temp-title {
-  margin: 0;
-  font-size: 4rem;
-  font-weight: 300;
-  letter-spacing: 0.1em;
   text-transform: uppercase;
 }

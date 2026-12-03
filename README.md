@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Cultre Boat: Design and PR page redesign
 
-## Getting Started
+A web developer assignment: two pages of cultreboat.com rebuilt with Next.js, TypeScript and CSS Modules.
 
-First, run the development server:
+## Pages
+
+- `/design`
+- `/pr`
+
+## What changed and why
+
+| Change | Why |
+|---|---|
+| Section jump buttons | Reach any section without scrolling the whole page |
+| Grids in place of repeating sliders | See the work at a glance, each picture shown once |
+| Image rows share one height without cropping | A tidier layout that keeps each picture whole |
+| One main heading per page, then section headings | Clearer structure for screen readers and search engines |
+| Full-screen menu closes with Esc and keeps keyboard focus inside | Usable without a mouse |
+| Images served at screen-appropriate sizes with `next/image` | Smaller downloads on phones |
+
+Observed in the original page source (December 2026):
+
+- PR page: 116 image tags for 58 different pictures, four `h1` headings, nine buttons without accessibility labels.
+- The three Layouts images referenced by the Design page returned HTTP 404 when downloaded, so this version links to the Instagram highlights instead.
+
+Page widths were checked at 375, 768 and 1440px.
+
+## Run it
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Structure
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- `app/` pages and their styles
+- `components/` header and contact block
+- `content/` wording and image list
+- `scripts/fetch-images.mjs` downloads the images
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Content and images belong to Cultre Boat. AI tools were used, as the brief allows.

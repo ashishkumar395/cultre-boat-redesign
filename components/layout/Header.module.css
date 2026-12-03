@@ -23,7 +23,7 @@
 }
 
 .logoIcon {
-  height: 2rem; /* PROPOSED: measure the original icon size later */
+  height: 2rem;
   width: auto;
 }
 
@@ -39,7 +39,7 @@
   cursor: pointer;
 }
 
-/* Full-screen menu. Fade length (0.4s) is PROPOSED; the original uses 1s. */
+/* Full-screen menu with a short fade */
 .overlay {
   position: fixed;
   inset: 0;
@@ -69,7 +69,6 @@
   list-style: none;
 }
 
-/* Bebas Neue on the overlay is CONFIRMED; the size is PROPOSED. */
 .link {
   font-family: var(--font-menu);
   font-size: clamp(2.5rem, 9vw, 5rem);
@@ -84,3 +83,4 @@
   text-decoration: underline;
   text-underline-offset: 0.15em;
 }
+
