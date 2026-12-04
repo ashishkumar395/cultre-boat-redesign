@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "main": {
+      "type": "build-your-box",
+      "settings": {
+        "collection": "teas",
+        "heading": "Build your box",
+        "text": "Pick any 3 teas. We pack them together as one box."
+      }
+    }
+  },
+  "order": ["main"]
+}

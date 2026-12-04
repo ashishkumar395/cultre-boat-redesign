@@ -1,0 +1,73 @@
+{%- assign box_collection = section.settings.collection -%}
+{%- assign box_size = 3 -%}
+
+<box-builder class="byb page-width" data-size="{{ box_size }}" data-currency="{{ cart.currency.iso_code }}" data-add-url="{{ routes.cart_add_url }}.js" data-cart-url="{{ routes.cart_url }}">
+  <div class="byb__intro">
+    <h1 class="title">{{ section.settings.heading | escape }}</h1>
+    <p>{{ section.settings.text | escape }}</p>
+  </div>
+
+  {%- if box_collection == blank or box_collection.products_count == 0 -%}
+    <p class="byb__empty">Choose a collection with products for this section in the theme editor.</p>
+  {%- else -%}
+    <ul class="byb__grid" role="list">
+      {%- for product in box_collection.products limit: 24 -%}
+        {%- assign variant = product.selected_or_first_available_variant -%}
+        <li>
+          <label class="byb__card">
+            <input type="checkbox" value="{{ variant.id }}" data-price="{{ variant.price }}" data-title="{{ product.title | escape }}" {% unless variant.available %}disabled data-sold-out{% endunless %}>
+            {%- if product.featured_image -%}
+              {{ product.featured_image | image_url: width: 600 | image_tag: loading: 'lazy', widths: '300,450,600', sizes: '(min-width: 750px) 30vw, 45vw', class: 'byb__image' }}
+            {%- else -%}
+              {{ 'product-1' | placeholder_svg_tag: 'byb__image' }}
+            {%- endif -%}
+            <span class="byb__name">{{ product.title | escape }}</span>
+            <span>{{ variant.price | money }}</span>
+            <span class="byb__state">{% if variant.available %}Add to box{% else %}Sold out{% endif %}</span>
+          </label>
+        </li>
+      {%- endfor -%}
+    </ul>
+
+    <div class="byb__bar color-background-1 gradient">
+      <div>
+        <p class="byb__count" aria-live="polite">0 of {{ box_size }} selected</p>
+        <p class="byb__total"></p>
+        <p class="byb__error" role="alert"></p>
+      </div>
+      <button type="button" class="button byb__add" disabled>Add box to cart</button>
+    </div>
+  {%- endif -%}
+</box-builder>
+
+<script src="{{ 'build-box.js' | asset_url }}" defer="defer"></script>
+
+<style>
+  .byb { display: block; padding-top: 3rem; padding-bottom: 3rem; }
+  .byb__intro { text-align: center; }
+  .byb__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; margin: 0; padding: 0; list-style: none; }
+  .byb__card { position: relative; display: flex; flex-direction: column; gap: 0.6rem; height: 100%; padding: 1.2rem; border: 2px solid rgba(var(--color-foreground), 0.15); border-radius: 1.2rem; text-align: center; cursor: pointer; }
+  .byb__card input { position: absolute; top: 1.8rem; right: 1.8rem; width: 2.2rem; height: 2.2rem; accent-color: rgb(var(--color-foreground)); }
+  .byb__card:has(input:checked) { border-color: rgb(var(--color-foreground)); }
+  .byb__card:has(input:focus-visible) { outline: 2px solid rgb(var(--color-foreground)); outline-offset: 3px; }
+  .byb__card:has(input:disabled) { opacity: 0.5; cursor: not-allowed; }
+  .byb__image { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 0.8rem; }
+  .byb__name { font-weight: 600; }
+  .byb__state { margin-top: auto; text-decoration: underline; }
+  .byb__bar { position: sticky; bottom: 0; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 2rem; padding: 1.5rem; border-top: 1px solid rgba(var(--color-foreground), 0.2); }
+  .byb__bar p { margin: 0; }
+  @media screen and (min-width: 750px) {
+    .byb__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Build your box",
+  "settings": [
+    { "type": "collection", "id": "collection", "label": "Products to choose from" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Build your box" },
+    { "type": "text", "id": "text", "label": "Intro text", "default": "Pick any 3 teas. We pack them together as one box." }
+  ]
+}
+{% endschema %}

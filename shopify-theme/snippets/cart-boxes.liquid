@@ -1,0 +1,52 @@
+{%- comment -%} Shows every line that shares a _box_id as one box {%- endcomment -%}
+{%- assign box_ids = '' -%}
+{%- for item in cart.items -%}
+  {%- if item.properties._box_id != blank -%}
+    {%- assign token = '|' | append: item.properties._box_id | append: '|' -%}
+    {%- unless box_ids contains token -%}
+      {%- assign box_ids = box_ids | append: token -%}
+    {%- endunless -%}
+  {%- endif -%}
+{%- endfor -%}
+
+{%- assign ids = box_ids | split: '|' -%}
+{%- for box_id in ids -%}
+  {%- if box_id == blank -%}{%- continue -%}{%- endif -%}
+  {%- assign box_total = 0 -%}
+  {%- assign box_keys = '' -%}
+  <div class="cart-box">
+    {%- capture box_lines -%}
+      {%- for item in cart.items -%}
+        {%- if item.properties._box_id == box_id -%}
+          {%- assign box_total = box_total | plus: item.final_line_price -%}
+          {%- assign box_keys = box_keys | append: item.key | append: ',' -%}
+          {%- assign box_name = item.properties.Box -%}
+          <li class="cart-box__item">
+            {%- if item.image -%}
+              <img src="{{ item.image | image_url: width: 160 }}" alt="" width="64" height="64" loading="lazy">
+            {%- endif -%}
+            <span>{{ item.product.title | escape }}{% if item.quantity > 1 %} × {{ item.quantity }}{% endif %}</span>
+            <span>{{ item.final_line_price | money }}</span>
+          </li>
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endcapture -%}
+    <div class="cart-box__head">
+      <h2 class="h3">{{ box_name | escape }}</h2>
+      <p class="h4">{{ box_total | money }}</p>
+    </div>
+    <ul role="list">{{ box_lines }}</ul>
+    <button type="button" class="button button--secondary" data-remove-box="{{ box_keys }}">Remove box</button>
+  </div>
+{%- endfor -%}
+
+<style>
+  .cart-items[hidden] { display: none !important; }
+  .cart-box { margin-bottom: 2rem; padding: 2rem; border: 2px solid rgba(var(--color-foreground), 0.2); border-radius: 1.2rem; }
+  .cart-box__head { display: flex; justify-content: space-between; gap: 1rem; }
+  .cart-box__head > * { margin: 0; }
+  .cart-box ul { margin: 1.5rem 0; padding: 0; list-style: none; }
+  .cart-box__item { display: flex; align-items: center; gap: 1.2rem; padding: 0.8rem 0; }
+  .cart-box__item img { border-radius: 0.6rem; object-fit: cover; }
+  .cart-box__item span:last-child { margin-left: auto; }
+</style>
